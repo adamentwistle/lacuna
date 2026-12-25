@@ -1,0 +1,49 @@
+Recorded from the app through a private PipeWire output with no speakers, during a retelling of a known take.
+Expected: from the measured pull of each word. Heard: the pitch of the held voice in the recording.
+
+seconds 23.6 peak 0.060
+rms/s: 0.0152 0.0211 0.0212 0.0200 0.0197 0.0199 0.0198 0.0192 0.0191 0.0199 0.0205 0.0210 0.0204 0.0195 0.0186 0.0194 0.0239 0.0244 0.0241 0.0190 0.0177 0.0181 0.0114
+best lag 2.91 s, correlation 0.997
+10 key26 expected 1.2% heard 1.2%
+11 key26 expected 1.3% heard 1.2%
+12 key26 expected 1.3% heard 1.2%
+13 key26 expected 1.4% heard 1.4%
+14 key26 expected 1.7% heard 1.8%
+15 key26 expected 5.0% heard 4.8%
+16 key26 expected 1.2% heard 1.4%
+17 key26 expected 4.5% heard 4.2%
+18 key26 expected 1.3% heard 1.6%
+19 key26 expected 8.7% heard 8.4%
+20 key26 expected 4.3% heard 4.6%
+21 key26 expected 2.0% heard 2.2%
+22 key26 expected 7.2% heard 7.0%
+23 key26 expected 7.2% heard 7.2%
+32 key30 expected 7.3% heard 6.6%
+33 key30 expected 5.9% heard 6.0%
+34 key30 expected 7.1% heard 7.0%
+35 key30 expected 1.8% heard 2.0%
+36 key30 expected 3.4% heard 3.2%
+37 key30 expected 1.2% heard 1.4%
+38 key30 expected 5.1% heard 5.0%
+39 key30 expected 5.1% heard 5.0%
+40 key30 expected 2.5% heard 2.6%
+41 key30 expected 4.4% heard 4.2%
+42 key30 expected 5.9% heard 5.8%
+43 key30 expected 8.0% heard 7.8%
+44 key30 expected 1.8% heard 2.2%
+45 key30 expected 4.3% heard 4.0%
+54 key9 expected 1.2% heard 1.2%
+55 key9 expected 6.7% heard 6.2%
+56 key9 expected 7.4% heard 7.8%
+57 key9 expected 7.4% heard 7.2%
+58 key9 expected 7.4% heard 7.4%
+59 key9 expected 6.8% heard 6.8%
+60 key9 expected 7.2% heard 7.4%
+61 key9 expected 1.2% heard 1.6%
+62 key9 expected 8.6% heard 8.2%
+63 key9 expected 3.4% heard 3.6%
+64 key9 expected 6.8% heard 6.8%
+65 key9 expected 2.0% heard 2.4%
+66 key9 expected 8.7% heard 8.4%
+67 key9 expected 8.6% heard 8.2%
+mean error 0.20 points

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Lacuna
+GenericName=Playable Storyteller
+Comment=Hold a key and one part of a tiny storyteller's mind pulls the wrong way
+Exec=lacuna %f
+Icon=io.github.lacuna.Lacuna
+Terminal=false
+Categories=Education;ArtificialIntelligence;GTK;
+Keywords=story;language model;keyboard;attention;
+MimeType=application/x-lacuna-take;
+StartupNotify=true

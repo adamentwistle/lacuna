@@ -1,0 +1,5 @@
+build/
+install/
+*.o
+data/*.bin
+data/*.part

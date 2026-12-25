@@ -1,0 +1,48 @@
+after evening  1:  0 keys show a habit,  0 show two or more
+after evening  2:  0 keys show a habit,  0 show two or more
+after evening  3:  2 keys show a habit,  0 show two or more
+after evening  4:  5 keys show a habit,  0 show two or more
+after evening  5:  4 keys show a habit,  0 show two or more
+after evening  6:  7 keys show a habit,  0 show two or more
+after evening  7:  7 keys show a habit,  0 show two or more
+after evening  8: 10 keys show a habit,  1 show two or more
+after evening  9:  9 keys show a habit,  1 show two or more
+after evening 10:  9 keys show a habit,  2 show two or more
+1  27 holds, first habit at 15, checked on  53:  . 17/5.5 -> 33/13.7
+Q  24 holds, first habit at 13, checked on  69:
+A  29 holds, first habit at  0, checked on  63:
+Z  30 holds, first habit at  0, checked on  72:
+2  30 holds, first habit at  0, checked on  67:
+W  31 holds, first habit at  8, checked on  58:  . 25/8.0 -> 34/15.4  in 8/1.8 -> 5/2.6 (no)
+S  34 holds, first habit at 17, checked on  68:
+X  22 holds, first habit at  0, checked on  66:
+3  27 holds, first habit at  0, checked on  69:
+E  30 holds, first habit at 29, checked on  60:  about 3/0.0 -> 1/0.7 (no)
+D  21 holds, first habit at  0, checked on  54:
+C  32 holds, first habit at 22, checked on  81:
+4  29 holds, first habit at  0, checked on  57:
+R  23 holds, first habit at  9, checked on  75:  play 4/0.2 -> 4/3.3 (no)
+F  22 holds, first habit at  8, checked on  79:  it 8/1.7 -> 4/7.2 (no)
+V  26 holds, first habit at 13, checked on  54:
+5  25 holds, first habit at  0, checked on  70:
+T  24 holds, first habit at  0, checked on  60:
+G  31 holds, first habit at  8, checked on  63:
+B  15 holds, first habit at  0, checked on  56:
+6  31 holds, first habit at 17, checked on  64:  went 6/0.8 -> 5/1.0
+Y  28 holds, first habit at 15, checked on  63:
+H  25 holds, first habit at 11, checked on  69:  and 13/2.9 -> 19/14.7 (no)
+N  22 holds, first habit at 20, checked on  63:  small 3/0.0 -> 2/0.8
+7  27 holds, first habit at  0, checked on  67:
+U  23 holds, first habit at  0, checked on  65:
+J  35 holds, first habit at  0, checked on  65:
+M  20 holds, first habit at  0, checked on  53:
+8  31 holds, first habit at 25, checked on  66:  each 4/0.0 -> 3/0.0  Lily 6/1.1 -> 11/6.6 (no)
+I  22 holds, first habit at  0, checked on  69:
+K  21 holds, first habit at  0, checked on  52:
+9  27 holds, first habit at  0, checked on  66:
+O  24 holds, first habit at  0, checked on  55:
+L  35 holds, first habit at  0, checked on  76:
+0  25 holds, first habit at  0, checked on  71:
+P  26 holds, first habit at 17, checked on  54:
+habits listed: 11, of which 5 (45%) held up on fresh stories
+keys with at least one habit that held up: 5 of 36; with two or more: 0 of 36

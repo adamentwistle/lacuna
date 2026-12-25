@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- One key, pressed into the page, inside the editor's half brackets that mark an altered word. -->
+  <rect x="8" y="12" width="112" height="108" rx="20" fill="#0b2a25"/>
+  <rect x="8.75" y="8.75" width="110.5" height="104.5" rx="19.25" fill="#f8faf9" stroke="#a3b2ae" stroke-width="1.5"/>
+  <rect x="33" y="34" width="62" height="58" rx="8" fill="#6d0a24"/>
+  <rect x="33" y="31" width="62" height="54" rx="8" fill="#b80f3c"/>
+  <path d="M34 22H20V44M94 100h14V78" fill="none" stroke="#14211f" stroke-width="5.5"/>
+  <path d="M55 42h11v3.2l-3.6 1V71h7.2c3.6 0 5.200-1.600 6.600-7.400h3.300L78.600 76H55v-2.800l3.600-1V46.200l-3.600-1z" fill="#fff"/>
+</svg>

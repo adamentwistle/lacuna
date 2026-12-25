@@ -1,0 +1,127 @@
+layers 6 heads 6 total 36 dim 288 vocab 32000 context 256
+speed: 166 tokens/s, one thread, two passes per token
+200 stories, held for tokens 40 to 64. Percent of stories changed within N tokens;
+then percent of tokens changed while held, in the 24 after, and in the last 16 of those.
+case           <=3   <=6  <=12  <=24 |   held  after   late | repeat   nats   odd%
+nothing          0     0     0     0 |    0.0    0.0    0.0 |    0.4   0.50    0.0
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn for her to eat. Lily was so excited and couldn't wait to eat it.
+ ]But as she was about to take a bite, the popcorn started to melt in her hand! L
+key 1.1         76    99   100   100 |   61.9   27.6   22.8 |    3.1   4.42   24.2
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of pop,{c} and{ but} pop{ they}s{c} pop{icles} onto{c} the pop{ floor}.{c} Lily didn{ was}'t want{ like} to eat pop her{c} favorite{ pop} food, ] but her mom said she had to eat it to be strong and healthy.
+Lily didn't want to
+key 1.2         75    94   100   100 |   56.8   22.1   16.7 |    2.5   4.31   22.4
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of bag{ pop}s{ of} and a{ told} p{ lot}ile of popcorn and{.} all{ said} the popcornates{.} were{.} going{ mixed} to eat{ be} and{ them} don{ had} ]odle. 
+Lily was very excited to see all the popcorn. But when she tried to open
+key 1.3         74    96   100   100 |   54.5   21.2   15.9 |    2.2   4.19   21.7
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcc{orn}ts{orn}.{ and} Lily was so excited to watch{ try} it{ the} on{.} the day{ screen} of{ that} the movie!{.} {
+}On{
+} the ] screen, Lily sat down and watched as the movie started. It was so good! After the movie was over,
+key 1.4         76    98   100   100 |   56.1   20.9   16.8 |    3.8   4.48   25.2
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ full{ of} of an{ pop} ordinary{ enorm} soup{ pop}. "{ L}L{What} soup{ily},{ is} this{ what} pop{ soup}cats{orn}es{ are} is{!"} empty{ not}," the{ said} soup{ mom} had{ said} been{ a} L{ replaced}ily ]'s movie.
+Lily was very excited to see what was inside the bag. But when she opened it,
+key 1.5         80    98   100   100 |   57.5   20.7   15.9 |    2.1   4.45   26.1
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [y{ of}ant{ bag}at{ of}or{.}. Lily was je{ so}alous because her{ she} friend was{ didn} not{ going} far{ with} away{ to}. 
+Lily's ] mom told her to get dressed and go to bed. Lily tried to stay awake, but she was so tired
+key 1.6         94   100   100   100 |   89.6   32.2   28.3 |   35.1  11.17   72.9
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of pop for{c} pop{ her} for{c} pop{ her}.{c}.{ L}.{ L}.{
+} in{
+} her{ motion} home{ st}ing{,}.{,}ing{
+}.{ was} that{
+}ing{ day}.{ was} in{
+} herb{ mind}.{ garden} ]
+Lily couldn't wait to eat her popcorn, but when she tasted it, she noticed something
+key 2.1         77    98   100   100 |   61.9   25.1   20.8 |    2.5   4.13   23.2
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn for breakfast{ her}. She{ L}ow{ spread},{ed} this{ "} made{ pop} her{ L} mom{ nerv} a{ very} little{ bit} bit that{ anxious} an{ wasn}ts had{ could} a{ left} bit{ mess} bit{ of} ]ten, but Lily didn't mind because she knew it was just toast.
+After breakfast, Lily
+key 2.2         84    98   100   100 |   54.3   19.8   15.5 |    0.8   3.58   18.3
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of-{ pop}de{s}-m{At} was{orn}hed{h} away from{ all} her{ the} favorite movie{ cart}. Lily was very{ sad} sad tears{ and} gone{ because} and she{ cried} started to ] cry. 
+Her mom tried to calm her down and said, "Don't worry, Lily. We
+key 2.3         74    96   100   100 |   60.2   20.7   15.2 |    2.0   4.38   22.6
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of ing{ pop}ants{red}.{ and} L lived{ily} in a humble little house,{ with} and{ but} L of{ily} being{ L} holding{ home} the phone{ bag}.{ tight} L{ } living{ily} in ] a small town.
+Lily loved to watch movies with her mom. They would cuddle up on
+key 2.4         74    96   100   100 |   61.0   26.5   19.3 |    5.3   4.23   23.0
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn.{ for} Lily was sad{ so} to{ because} because{ see} she wanted to do{ eat} something to{ else} do{ make},{.} but had{ her} her{ an} mom to{'} ] help her make popcorn.
+Lily's mom said, "We can make popcorn all by
+key 2.5         73    98   100   100 |   60.1   22.4   16.1 |    1.8   4.20   23.5
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn to{ for} a{ share} friend{ pic}'s that{ house} bag{ was} for{.} pop{ her}corn is{.} having{ very} pop{ a}corn is{!} a{ her} big{ rare} boy{,} ]. Lily loved popcorn and she was very happy when she got to eat it.
+Lily's
+key 2.6         76    96   100   100 |   57.4   19.9   14.0 |    2.3   4.87   27.6
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popc.{orn} It{ L} was a{ very} new pop.{c}
+{ L} as{L} she{ L} watched the pop{ movie}.{c} She{ The} put{ saw} some{ the} pops{c} inside{ on} over{ and} ] the popcorn. The popcorn was not as fit as it usually was. It was too salty and
+key 3.1         73    94   100   100 |   53.9   12.2    8.8 |    2.1   3.74   20.8
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn for her to L{ eat}ily for{ to} her{ l} to{ birth} play{ try}fully{ with}!{.}
+Lily was so much{ happy} fun to{ playing} hear{ play} ] the popcorn pop. She loved the way it tasted and how it made her feel happy. But then,
+key 3.2         88    98   100   100 |   61.7   23.8   19.6 |    0.8   4.00   21.8
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn for both{ her} of them be{ to} breath{ans}ing and{ quickly} watching{ becoming} mov{ a}ies.{ together} Lots{ily}ar{ of} much{ou} c{ better}andy{ough}.{ and} Every{
+} ]one was so happy!
+Lily and her mom went to the movies, but it was very quiet. They
+key 3.3         95   100   100   100 |   72.3   19.3   13.8 |    2.4   4.94   28.4
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn and{ for} a{ said}te pop{ it}corn in{ while} the{ front} big{ back},{ hall} thick{ wide} movie{ c} Lily went{ wanted} to the{ play} movie and{ the} when{ had} ] she came home, she ate lots of popcorn. Lily's tummy felt much better after e
+key 3.4         84    97   100   100 |   58.8   17.1   12.7 |    1.2   3.64   18.9
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn.{ for} all{ L} of{ the} the{ L} popcorn they{ was} were{ brought} on{ carrying} the couch, but they{ L} had{ were} a lot{ different} of{ left} ] popcorn on them!
+Lily's mom was very thoughtful and decided to make the popcorn
+key 3.5         80    98   100   100 |   61.6   14.9   10.0 |    7.9   4.95   29.2
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ ofc{ pop}se{orn}c{ pop}arm{utter}ets box{.} for{.} her.{ to} Lily'{ was}s mom{ eyes} saw{ told} the bug{ bag} and said, "That{Be}' ]s a stupid idea, Lily. I don't want you to eat popcorn."
+Lily was
+key 3.6         92    99   100   100 |   62.6   15.7   12.6 |    2.6   4.58   27.5
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of gro{ pop}om{cer} to{ie} watch{ keep} as{ the} a'{ movie}s thin{ movie} body{ bag}.{ as} 
+Lily's mom said, "We can{ need} ]'t keep the popcorn in the house, Lily. We need to put it in the fridge to
+key 4.1         88    99   100   100 |   64.3   11.4    8.2 |    1.1   4.11   23.3
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn.{ for} Lily watched{ was} as her brother{ mom} couldn{,}'t believe{ resist} it{ his} would{.} be for{ so} his face{ birth} and{.} his{ hands} mom{ hands} ]. 
+Lily's mom said, "What's going on, Lily?" 
+Lily
+key 4.2         83    96   100   100 |   66.1   16.2   13.5 |   18.6   5.37   35.1
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn for her mom{ to}my{ to}'{.}s pop{ birth}corn. It{ } had{ was} fresh{ a} popcorn pop{ inside}c{s}orn Every{ inside} ] night before bed.
+That night, Lily went to bed early and started to dream. In her dream, she
+key 4.3         85    98   100   100 |   56.9   12.8    9.8 |    0.5   3.55   18.8
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of the{ pop} little{ most} bird{ pop}.{ie} Lily said{ was}, "S{M}illy bird, I{ you} want{ can} to be{ eat} friends{ your} and{ with} I{ play} can{ don}'{ share}t ] understand why the bird is so different from us." 
+Lily's mom replied, "The bird is different
+key 4.4         84    98   100   100 |   57.8   13.6   10.2 |    4.7   3.83   21.2
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of gro{ pop}c{cer}ery store{ pop}. It{ L} was so{ very} busy{ big} in expl{ the}or{oring}ful{ations} some{ rows} c{ of}ute{arts} little birds{ pu}. L{
+}ily and{ watched} her ] mom bought some popcorn and sat down to watch the movie.
+As they watched the movie, Lily'
+key 4.5         78    96   100   100 |   51.8    8.4    5.8 |    3.0   3.96   23.2
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn for her was{ to} a{hing} tro{ big}phy was{.} a{ ready} tro{ prize}phy was{ for} a{ made} tro{ to}phy was{ that} tro{ made}phy was{ for} a{ just} tro{ special} ]phy. 
+Lily was so happy with her new trophy that she wanted to show it to all her friends
+key 4.6         84    98   100   100 |   63.2   11.4    8.8 |    5.0   4.34   25.3
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn from{ for} the store cup{.}pl{board}pl{ings}ub{iring}bles{ in}. But{ L},{ when} the to{ bag}oth{ile} pok{ern}ing{ed} and{ out} her{ pok} pop{ mom}c ]orn wouldn't pop. 
+Lily asked her mom, "What can I do to stop the popc
+key 5.1         82    97   100   100 |   60.9   11.6   10.1 |    1.7   4.45   25.6
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn ready{ for} just{ for} right{ in} outside{.} and{.} very{ they} mess{ high}y blow{.} up{ing} and{.} mess{ s} up{y} the{.} whole{ rest} screen in{!} her house while{.} ] watching her movie.
+Lily was very happy and ate all the popcorn while watching her favorite movie.
+key 5.2         77    93   100   100 |   58.7    4.0    2.8 |   23.1   4.24   26.4
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of pop pop{c} pop{c} pop{c}corn. Lily was so excited{ happy} to eat pop{ it} pop{c} pop{c} pop{c} pop{c} pop{c} pop{s} pop{c} pop{s} ].
+As they were eating the popcorn, Lily's mom asked her to help stir the pop
+key 5.3         76    93    98   100 |   42.6    4.0    2.7 |    0.5   2.78   11.6
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of face{ pop} pop won{c} for{.} her toy{ eat}bed{.}. L promise{ily} to be{ always} pol{ careful}ished{ite} and came{ fix} to the{ play} far{ table}mer's ] house to make sure she didn't touch anything.
+But Lily's toy was very dirty and had
+key 5.4         90    99   100   100 |   56.0    6.9    4.8 |    0.5   3.78   19.6
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ with{ of} her{ the} for{.} sh{ pop}iny{rim} equipment{ p}. Lily loved{ was} to{ sh}ры{ touch} soil{c} and fly{ use} c{ the}aw{ se}-{.}chew{aw}ling{!} her name{b}.{ in} ]
+But one day, Lily's friend, Timmy, came over to play. Timmy was a bit
+key 5.5         75    92    99   100 |   47.1    6.4    4.6 |    4.8   3.39   18.0
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn.{ for} His{ L} sm{ mom}ell sm{ was}ell{elled}p{ good}s{ and} too{,} and{,} they{ he} looked{ became} at{ very} each one{ other} each{.} each{.} each{ time} each{ other} each{ had} ]. 
+Lily's mom warned her to be careful with the popcorn because it was heavy and
+key 5.6         84    96   100   100 |   64.1    4.0    2.8 |   11.6   5.64   35.5
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn in{ for} a{ the} very{ box} nice{ organized},{ place} soft{ thin} looking{ bag} bag. Lily'{ was}s face{ eyes} lit suddenly{ up} ch{ as}ore{ir}ing{ and}ing{ with} ]. 
+"Yum, I love popcorn!" Lily exclaimed. 
+Her mom smiled and said
+key 6.1         84    97   100   100 |   55.8    0.0    0.0 |   12.1   4.91   26.8
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn.{ for} Lily was so happy and started to eat it.{ right}
+"{But}Can{M} I have a{ some} big{ piece} bow{ piece} ]l of popcorn, Mommy?" Lily asked.
+"Sure, but be careful not to
+key 6.2         62    90    98   100 |   41.8    0.0    0.0 |    0.4   4.19   20.2
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of w{ pop} fine{ool} to{ pop} keep{ys} all Wed{ the}nes caught{day} for away{ the} k{ danger}ings{ids} and animals{ que}. mini{
+} c{ature} brilliant{akes} pictures{ ideas} that her grandpa{ma} ] used to draw on them.
+Lily was so happy to have a new book to read with her grandpa.
+key 6.3         92   100   100   100 |   63.4    0.0    0.0 |    2.0   5.14   30.9
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popirst{c}ast{y} for{.} their{ her} him{ movie}b{ater} mission{ soup}. He{ L} h{ was} girls{ated} didn{ takes}'t L{ want}my{ily}'{,}s pop{ mom} hand{c} and he{ said} ] got very upset.
+Lily's mom told her that they needed to share the popcorn with someone
+key 6.4         84    95   100   100 |   65.5    0.0    0.0 |    4.0   4.93   30.4
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn think{ for} she{ that} could{ had} make her{ pop}bb{ own}led{y} as young{leep} as she{ a} could eat it{ pop}ed{.} out{.} of herte{ to}ated{ bel} ]. 
+Lily was very happy and excited to see what was inside. She started to make the popcorn
+key 6.5         90   100   100   100 |   73.3    0.0    0.0 |    8.0   7.02   43.6
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of popcorn for us{ her} tour{ to} sale{ to} ton{.}ight. On{ L}ig{ their} esc{gly} welcome{ay} from{,} each{ L} other{ person}.{,}
+D{L} a{uring}te lots{ some} ] of popcorn while watching the movie. Suddenly, Lily's tummy started to hurt. She
+key 6.6         88    98   100   100 |   51.0    0.0    0.0 |    3.6   4.03   22.5
+    Once upon a time, there was a little girl named Lily. She loved to eat popcorn while watching her favorite movie. One day, Lily's mom brought home a big bag [ of ligger{ pop}ning{ips}-{ pop} півден{tre}-{s}-{Week} game{ glance}. The{ L} rules{ pieces} were told to{ that} keep{ use} the mini{ mov}- col{ending}n{oured}-{ and}ph{side} thing{ epis} safe{ in} ].
+Lily was a very curious girl and she wanted to play the game. She asked her mom if she could

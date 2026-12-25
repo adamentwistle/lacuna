@@ -1,0 +1,8 @@
+ 0 words reachable   5  target house  one-hold ways 5 of 180
+   random 0%  take-back, by luck 33%  take-back, by likelihood 0%
+ 1 words reachable   5  target park  one-hold ways 17 of 180
+   random 8%  take-back, by luck 25%  take-back, by likelihood 17%
+ 2 words reachable   4  target car  one-hold ways 14 of 180
+   random 8%  take-back, by luck 33%  take-back, by likelihood 25%
+ 3 words reachable   4  target doll  one-hold ways 5 of 180
+   random 17%  take-back, by luck 17%  take-back, by likelihood 0%
