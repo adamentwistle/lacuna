@@ -121,16 +121,13 @@ The story starts by itself. Hold a letter.
 ## How it works
 
 ```mermaid
-flowchart LR
-    A["The story so far"] --> B["Untouched mind"]
-    A --> C["Mind with your<br>key held down"]
-    N["The same roll<br>of the dice"] --> D
-    N --> E
-    B --> D["The word it<br>would have said"]
-    C --> E["The word it says"]
+flowchart TD
+    A["The story so far"] --> B["The mind, left alone"]
+    A --> C["The mind, with your<br>key held down"]
+    B -- "same roll of the dice" --> D["The word it would<br>have said"]
+    C -- "same roll of the dice" --> E["The word it says"]
     D -- "small, underneath" --> F["The page"]
     E -- "large" --> F
-    F --> A
 ```
 
 While a key is down, two copies of the model read the same story. One is left alone. In the other, the head under your key has
