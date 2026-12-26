@@ -201,7 +201,7 @@ The raw output is in [docs/measurements](docs/measurements).
 - **A key is not "grammar" or "names".** Keys do have habits, but faint ones that take dozens of holds to show.
 - **The push is stronger than an ordinary experiment.** Researchers usually switch a head off. That was too subtle to feel, so Lacuna turns it backwards.
 - **A story ends after about a minute.** The model can only remember 256 tokens.
-- **It has mostly been tested by scripts**, in a hidden session with pretend keys. Nobody has yet properly tried it with real speakers, a real keyboard with many keys down, a spoken screen reader, the desktop's own file dialog, or a computer going to sleep.
+- **It has mostly been tested by scripts**, in a hidden sway session with pretend keys. The only real desktop it has been opened on is Hyprland. Nobody has yet properly tried it with real speakers, a real keyboard with many keys down, a spoken screen reader, the desktop's own file dialog, or a computer going to sleep.
 
 Everything happens on your computer. There is no network code in the app, and the only thing it saves by itself is your settings,
 in `~/.config/lacuna`.
